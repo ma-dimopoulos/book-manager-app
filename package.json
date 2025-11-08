@@ -1,0 +1,26 @@
+{
+  "name": "book-manager-app",
+  "version": "1.0.0",
+  "description": "Book Search web application built with Node.js, Express, and SQLite. Developed as part of the Web Technologies course at Harokopio University.",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "sqlite3",
+    "web",
+    "books",
+    "html",
+    "css"
+  ],
+  "author": "Michail-Angelos Dimopoulos",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6"
+  }
+}
